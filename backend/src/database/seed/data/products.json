@@ -1,0 +1,110 @@
+[
+  {
+    "id": "prod_oak_desk",
+    "name": "Oak Writing Desk",
+    "shortDescription": "Solid oak desk with two drawers, 120 × 60 cm.",
+    "inStock": 12,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 24999, "eurMinor": 28999 }
+  },
+  {
+    "id": "prod_ergo_chair",
+    "name": "Ergonomic Office Chair",
+    "shortDescription": "Mesh back, adjustable lumbar support and armrests.",
+    "inStock": 25,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 18999, "eurMinor": 21999 }
+  },
+  {
+    "id": "prod_bookshelf",
+    "name": "Walnut Bookshelf",
+    "shortDescription": "Five shelves, walnut veneer. Last one in stock!",
+    "inStock": 1,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 13950, "eurMinor": 16250 }
+  },
+  {
+    "id": "prod_sofa",
+    "name": "Three-Seat Sofa",
+    "shortDescription": "Made to order in linen fabric. Ships in 6–8 weeks.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": true,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 89900, "eurMinor": 104900 }
+  },
+  {
+    "id": "prod_headphones",
+    "name": "Noise-Cancelling Headphones",
+    "shortDescription": "Over-ear, 30-hour battery, USB-C.",
+    "inStock": 40,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 19900, "eurMinor": 22900 }
+  },
+  {
+    "id": "prod_monitor",
+    "name": "27\" 4K Monitor",
+    "shortDescription": "IPS panel, USB-C with 65 W power delivery.",
+    "inStock": 6,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 32999, "eurMinor": 37999 }
+  },
+  {
+    "id": "prod_keyboard",
+    "name": "Mechanical Keyboard",
+    "shortDescription": "Hot-swappable switches, UK ISO layout. Currently sold out.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 8999, "eurMinor": 10499 }
+  },
+  {
+    "id": "prod_webcam",
+    "name": "HD Webcam",
+    "shortDescription": "1080p, built-in microphone. Sold in the UK store only (GBP).",
+    "inStock": 15,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 5499 }
+  },
+  {
+    "id": "prod_smart_kettle",
+    "name": "Smart Kettle",
+    "shortDescription": "App-controlled temperature. Sold in the Irish store only (EUR).",
+    "inStock": 10,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "eurMinor": 6999 }
+  },
+  {
+    "id": "prod_notebook",
+    "name": "Linen Notebook",
+    "shortDescription": "A5, 192 dotted pages. Not in any discount category.",
+    "inStock": 200,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "gbpMinor": 1250, "eurMinor": 1450 }
+  },
+  {
+    "id": "prod_gift_wrap",
+    "name": "Gift Wrapping",
+    "shortDescription": "Recycled paper and ribbon. Always available.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": true,
+    "category": null,
+    "priceList": { "gbpMinor": 499, "eurMinor": 599 }
+  },
+  {
+    "id": "prod_smart_speaker",
+    "name": "Smart Speaker",
+    "shortDescription": "Coming soon — no price set yet.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": {}
+  }
+]

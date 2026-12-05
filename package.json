@@ -1,0 +1,27 @@
+{
+  "name": "fena-orders",
+  "private": true,
+  "description": "Fena full-stack assessment: Orders module (NestJS + TypeORM + React)",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "infra:up": "docker compose up -d --wait",
+    "infra:down": "docker compose down",
+    "db:migrate": "npm run db:migrate -w backend",
+    "db:seed": "npm run db:seed -w backend",
+    "setup": "npm run infra:up && npm run db:migrate && npm run db:seed",
+    "dev": "concurrently -k -n api,worker,web -c blue,magenta,green \"npm run dev:api -w backend\" \"npm run dev:worker -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "test": "npm run test -w backend && npm run test -w frontend",
+    "test:backend": "npm run test -w backend",
+    "lint": "npm run lint -w backend && npm run lint -w frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  },
+  "engines": {
+    "node": ">=24.9"
+  }
+}
