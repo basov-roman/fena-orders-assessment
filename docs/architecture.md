@@ -67,15 +67,15 @@ sequenceDiagram
   participant E as Email provider
 
   C->>API: POST /orders/:id/payments (Idempotency-Key)
-  API->>DB: BEGIN; lock order row (FOR UPDATE)
-  API->>DB: insert payment_attempt, order → confirmed/paid,<br/>coupon → used, completedOrdersCount+1,<br/>insert outbox_event "order.paid"; COMMIT
+  API->>DB: BEGIN, lock order row (FOR UPDATE)
+  API->>DB: insert payment_attempt, order → confirmed/paid,<br/>coupon → used, completedOrdersCount+1,<br/>insert outbox_event "order.paid", COMMIT
   API-->>C: 201 paid (response does not wait for email)
   loop every 1 s
     W->>DB: select unpublished outbox events (SKIP LOCKED)
     W->>Q: add job (jobId = event id) and mark event published
   end
   Q->>W: order.paid job
-  W->>DB: notification row (unique per order+type); skip if already sent
+  W->>DB: notification row (unique per order+type),<br/>skip if already sent
   W->>E: send confirmation
   alt provider error
     W-->>Q: throw → retry in 2 s, 4 s, 8 s … (6 attempts)
